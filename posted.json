@@ -302,7 +302,8 @@
       "My daughter's 'unique relationship' with her cellmate",
       "Amber Hagerman's 40th birthday is today, but her disappearance remains unsolved",
       "My son-in-law's vile comments cost me Thanksgiving dinner",
-      "Mom's ghost story changed my mind"
+      "Mom's ghost story changed my mind",
+      "A lawyer's mysterious disappearance in camouflage fatigues"
     ]
   },
   "uploads": [
@@ -5881,6 +5882,21 @@
       "tiktok": false,
       "tiktok_post_ids": [],
       "ts": "2026-11-29T14:55:40"
+    },
+    {
+      "channel": "threadfire",
+      "topic": "A lawyer's mysterious disappearance in camouflage fatigues",
+      "title": "The Vanished Jurist",
+      "story": "The case of David Glenn Lewis\u2026 one of the strangest cases I\u2019ve ever came across\u2026",
+      "story_id": "reddit:1y7h1ua",
+      "story_url": "https://reddit.com/r/UnresolvedMysteries/comments/1y7h1ua/the_case_of_david_glenn_lewis_one_of_the/",
+      "trend_id": null,
+      "trend_url": null,
+      "theme": null,
+      "youtube": null,
+      "tiktok": false,
+      "tiktok_post_ids": [],
+      "ts": "2026-11-30T00:04:33"
     }
   ]
 }
