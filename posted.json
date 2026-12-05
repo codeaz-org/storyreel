@@ -310,7 +310,8 @@
       "My sister's boyfriend got Pavlov'd by my mint habit",
       "My Mom's obsession with my Dad's 'murder' is tearing us apart",
       "My wife's 'friendly' houseguest turned out to be a toxic presence",
-      "My new owner's dad is a total DILF, but I'm not a toy"
+      "My new owner's dad is a total DILF, but I'm not a toy",
+      "My student's suspicious silence"
     ]
   },
   "uploads": [
@@ -6009,6 +6010,21 @@
       "tiktok": false,
       "tiktok_post_ids": [],
       "ts": "2026-12-04T20:38:50"
+    },
+    {
+      "channel": "threadfire",
+      "topic": "My student's suspicious silence",
+      "title": "The Quiet Student",
+      "story": "I Had Another Student Fail AI Verification",
+      "story_id": "reddit:1yb1o2y",
+      "story_url": "https://reddit.com/r/shortscarystories/comments/1yb1o2y/i_had_another_student_fail_ai_verification/",
+      "trend_id": null,
+      "trend_url": null,
+      "theme": null,
+      "youtube": null,
+      "tiktok": false,
+      "tiktok_post_ids": [],
+      "ts": "2026-12-05T05:08:34"
     }
   ]
 }
