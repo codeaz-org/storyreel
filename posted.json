@@ -314,7 +314,8 @@
       "My student's suspicious silence",
       "Serial killer in Flint Michigan: Four sets of remains identified",
       "The 50 Stab Wounds That Left No Witnesses",
-      "The Hiker Who Vanished in the Bay Area"
+      "The Hiker Who Vanished in the Bay Area",
+      "The Connecticut Foreclosure Family's Mysterious Disappearance"
     ]
   },
   "uploads": [
@@ -6073,6 +6074,21 @@
       "tiktok": false,
       "tiktok_post_ids": [],
       "ts": "2026-12-06T04:50:38"
+    },
+    {
+      "channel": "threadfire",
+      "topic": "The Connecticut Foreclosure Family's Mysterious Disappearance",
+      "title": "The Connecticut Family That Vanished",
+      "story": "Connecticut Foreclosure Family",
+      "story_id": "reddit:1yc7e1d",
+      "story_url": "https://reddit.com/r/UnresolvedMysteries/comments/1yc7e1d/connecticut_foreclosure_family/",
+      "trend_id": null,
+      "trend_url": null,
+      "theme": null,
+      "youtube": null,
+      "tiktok": false,
+      "tiktok_post_ids": [],
+      "ts": "2026-12-06T15:29:14"
     }
   ]
 }
