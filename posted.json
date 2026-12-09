@@ -320,7 +320,8 @@
       "Pickle the postman's nemesis: a barking controversy",
       "The Store-Shopper Mix-Up: A Decades-Long Mystery Solved",
       "I Stole My Husband Before Anyone Could Buy Him",
-      "My newborn son gives me the creeps"
+      "My newborn son gives me the creeps",
+      "My best friend's secret visits to my 86-year-old grandmother"
     ]
   },
   "uploads": [
@@ -6169,6 +6170,21 @@
       "tiktok": false,
       "tiktok_post_ids": [],
       "ts": "2026-12-08T17:45:39"
+    },
+    {
+      "channel": "threadfire",
+      "topic": "My best friend's secret visits to my 86-year-old grandmother",
+      "title": "A Secret Kept",
+      "story": "My best friend told me he\u2019s dating my 86 year old grandmother. Last night, I found out what he\u2019s actually been visiting.",
+      "story_id": "reddit:1yevkln",
+      "story_url": "https://reddit.com/r/nosleep/comments/1yevkln/my_best_friend_told_me_hes_dating_my_86_year_old/",
+      "trend_id": null,
+      "trend_url": null,
+      "theme": null,
+      "youtube": null,
+      "tiktok": false,
+      "tiktok_post_ids": [],
+      "ts": "2026-12-09T03:42:34"
     }
   ]
 }
