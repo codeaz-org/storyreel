@@ -321,7 +321,8 @@
       "The Store-Shopper Mix-Up: A Decades-Long Mystery Solved",
       "I Stole My Husband Before Anyone Could Buy Him",
       "My newborn son gives me the creeps",
-      "My best friend's secret visits to my 86-year-old grandmother"
+      "My best friend's secret visits to my 86-year-old grandmother",
+      "My daughter's desperate bid to banish the shadows"
     ]
   },
   "uploads": [
@@ -6185,6 +6186,21 @@
       "tiktok": false,
       "tiktok_post_ids": [],
       "ts": "2026-12-09T03:42:34"
+    },
+    {
+      "channel": "threadfire",
+      "topic": "My daughter's desperate bid to banish the shadows",
+      "title": "The Shadows in the Night",
+      "story": "My daughter sleeps with all the lights on.",
+      "story_id": "reddit:1yfhtwn",
+      "story_url": "https://reddit.com/r/shortscarystories/comments/1yfhtwn/my_daughter_sleeps_with_all_the_lights_on/",
+      "trend_id": null,
+      "trend_url": null,
+      "theme": null,
+      "youtube": null,
+      "tiktok": false,
+      "tiktok_post_ids": [],
+      "ts": "2026-12-09T20:08:39"
     }
   ]
 }
