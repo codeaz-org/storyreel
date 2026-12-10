@@ -322,7 +322,8 @@
       "I Stole My Husband Before Anyone Could Buy Him",
       "My newborn son gives me the creeps",
       "My best friend's secret visits to my 86-year-old grandmother",
-      "My daughter's desperate bid to banish the shadows"
+      "My daughter's desperate bid to banish the shadows",
+      "Murder hidden behind a wall"
     ]
   },
   "uploads": [
@@ -6201,6 +6202,21 @@
       "tiktok": false,
       "tiktok_post_ids": [],
       "ts": "2026-12-09T20:08:39"
+    },
+    {
+      "channel": "threadfire",
+      "topic": "Murder hidden behind a wall",
+      "title": "The Wall That Held a Secret",
+      "story": "Skeletal remains of Thomas Pickens, around 55 - 60 y/o, were found concealed in the wall of an abandoned dilapidated house in Warren, OH, on March 26th 2015.",
+      "story_id": "reddit:1yff0pv",
+      "story_url": "https://reddit.com/r/UnresolvedMysteries/comments/1yff0pv/skeletal_remains_of_thomas_pickens_around_55_60/",
+      "trend_id": null,
+      "trend_url": null,
+      "theme": null,
+      "youtube": null,
+      "tiktok": false,
+      "tiktok_post_ids": [],
+      "ts": "2026-12-10T12:02:24"
     }
   ]
 }
