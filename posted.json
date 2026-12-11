@@ -323,7 +323,8 @@
       "My newborn son gives me the creeps",
       "My best friend's secret visits to my 86-year-old grandmother",
       "My daughter's desperate bid to banish the shadows",
-      "Murder hidden behind a wall"
+      "Murder hidden behind a wall",
+      "Someone's been screaming for help from inside a cave for 70 years"
     ]
   },
   "uploads": [
@@ -6217,6 +6218,21 @@
       "tiktok": false,
       "tiktok_post_ids": [],
       "ts": "2026-12-10T12:02:24"
+    },
+    {
+      "channel": "threadfire",
+      "topic": "Someone's been screaming for help from inside a cave for 70 years",
+      "title": "Echoes from the Abyss",
+      "story": "In my town, someone has been screaming for help from inside a cave for the last 70 years.",
+      "story_id": "reddit:1ygcj5w",
+      "story_url": "https://reddit.com/r/nosleep/comments/1ygcj5w/in_my_town_someone_has_been_screaming_for_help/",
+      "trend_id": null,
+      "trend_url": null,
+      "theme": null,
+      "youtube": null,
+      "tiktok": false,
+      "tiktok_post_ids": [],
+      "ts": "2026-12-11T05:34:58"
     }
   ]
 }
