@@ -324,7 +324,8 @@
       "My best friend's secret visits to my 86-year-old grandmother",
       "My daughter's desperate bid to banish the shadows",
       "Murder hidden behind a wall",
-      "Someone's been screaming for help from inside a cave for 70 years"
+      "Someone's been screaming for help from inside a cave for 70 years",
+      "Grandpa's phone interrupts his final goodbye"
     ]
   },
   "uploads": [
@@ -6233,6 +6234,21 @@
       "tiktok": false,
       "tiktok_post_ids": [],
       "ts": "2026-12-11T05:34:58"
+    },
+    {
+      "channel": "threadfire",
+      "topic": "Grandpa's phone interrupts his final goodbye",
+      "title": "The Final Ring",
+      "story": "Grandpa's Last Words Were the Secret to His Christmas Stuffing",
+      "story_id": "reddit:1ygzqug",
+      "story_url": "https://reddit.com/r/shortscarystories/comments/1ygzqug/grandpas_last_words_were_the_secret_to_his/",
+      "trend_id": null,
+      "trend_url": null,
+      "theme": null,
+      "youtube": null,
+      "tiktok": false,
+      "tiktok_post_ids": [],
+      "ts": "2026-12-11T22:56:00"
     }
   ]
 }
