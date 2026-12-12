@@ -325,7 +325,8 @@
       "My daughter's desperate bid to banish the shadows",
       "Murder hidden behind a wall",
       "Someone's been screaming for help from inside a cave for 70 years",
-      "Grandpa's phone interrupts his final goodbye"
+      "Grandpa's phone interrupts his final goodbye",
+      "My mom's weird behavior with my girlfriend"
     ]
   },
   "uploads": [
@@ -6249,6 +6250,21 @@
       "tiktok": false,
       "tiktok_post_ids": [],
       "ts": "2026-12-11T22:56:00"
+    },
+    {
+      "channel": "threadfire",
+      "topic": "My mom's weird behavior with my girlfriend",
+      "title": "Mom's Unsettling Behavior",
+      "story": "My mom keeps acting like my girlfriend",
+      "story_id": "reddit:1yhqitu",
+      "story_url": "https://reddit.com/r/shortscarystories/comments/1yhqitu/my_mom_keeps_acting_like_my_girlfriend/",
+      "trend_id": null,
+      "trend_url": null,
+      "theme": null,
+      "youtube": null,
+      "tiktok": false,
+      "tiktok_post_ids": [],
+      "ts": "2026-12-12T13:16:50"
     }
   ]
 }
