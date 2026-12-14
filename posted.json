@@ -328,7 +328,8 @@
       "Grandpa's phone interrupts his final goodbye",
       "My mom's weird behavior with my girlfriend",
       "My Therapist Told Me to Stop Carrying My Younger Self Around",
-      "The Disappearance of Bonita Bickwit and Mitchel Weiser"
+      "The Disappearance of Bonita Bickwit and Mitchel Weiser",
+      "A Map Maker's Baffling Disappearance"
     ]
   },
   "uploads": [
@@ -6297,6 +6298,21 @@
       "tiktok": false,
       "tiktok_post_ids": [],
       "ts": "2026-12-14T03:08:27"
+    },
+    {
+      "channel": "threadfire",
+      "topic": "A Map Maker's Baffling Disappearance",
+      "title": "The Cartographer's Vanishing Point",
+      "story": "Remains Found in 2018 Identified as Map Maker Who Went Missing in 1928",
+      "story_id": "reddit:1yjg1ji",
+      "story_url": "https://reddit.com/r/UnresolvedMysteries/comments/1yjg1ji/remains_found_in_2018_identified_as_map_maker_who/",
+      "trend_id": null,
+      "trend_url": null,
+      "theme": null,
+      "youtube": null,
+      "tiktok": false,
+      "tiktok_post_ids": [],
+      "ts": "2026-12-14T23:57:21"
     }
   ]
 }
