@@ -331,7 +331,8 @@
       "The Disappearance of Bonita Bickwit and Mitchel Weiser",
       "A Map Maker's Baffling Disappearance",
       "My uncle wouldn't lend me $3,000. Then he left me ten million. Now I know why.",
-      "I'm not gay, but I looked"
+      "I'm not gay, but I looked",
+      "My coworker's 'free' coffee break cost me my job"
     ]
   },
   "uploads": [
@@ -6345,6 +6346,21 @@
       "tiktok": false,
       "tiktok_post_ids": [],
       "ts": "2026-12-16T08:28:20"
+    },
+    {
+      "channel": "threadfire",
+      "topic": "My coworker's 'free' coffee break cost me my job",
+      "title": "The Free Cup That Fired Me",
+      "story": "I need someone to explain what happened on Friday because I'm crazy but not batshit crazy!",
+      "story_id": "reddit:1yl8grn",
+      "story_url": "https://reddit.com/r/Glitch_in_the_Matrix/comments/1yl8grn/i_need_someone_to_explain_what_happened_on_friday/",
+      "trend_id": null,
+      "trend_url": null,
+      "theme": null,
+      "youtube": null,
+      "tiktok": false,
+      "tiktok_post_ids": [],
+      "ts": "2026-12-16T20:48:49"
     }
   ]
 }
