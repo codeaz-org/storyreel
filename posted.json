@@ -335,7 +335,8 @@
       "My coworker's 'free' coffee break cost me my job",
       "The Mysterious Fridge in the Rental",
       "The proposed sentence was cruel and unusual",
-      "I sold my body for a fish"
+      "I sold my body for a fish",
+      "My brother brought his kids to my Christmas Party"
     ]
   },
   "uploads": [
@@ -6409,6 +6410,21 @@
       "tiktok": false,
       "tiktok_post_ids": [],
       "ts": "2026-12-17T18:14:32"
+    },
+    {
+      "channel": "threadfire",
+      "topic": "My brother brought his kids to my Christmas Party",
+      "title": "an unexpected guest",
+      "story": "My brother brought his kids to my Christmas Party.",
+      "story_id": "reddit:1ymn19z",
+      "story_url": "https://reddit.com/r/shortscarystories/comments/1ymn19z/my_brother_brought_his_kids_to_my_christmas_party/",
+      "trend_id": null,
+      "trend_url": null,
+      "theme": null,
+      "youtube": null,
+      "tiktok": false,
+      "tiktok_post_ids": [],
+      "ts": "2026-12-17T22:10:20"
     }
   ]
 }
