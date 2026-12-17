@@ -334,7 +334,8 @@
       "I'm not gay, but I looked",
       "My coworker's 'free' coffee break cost me my job",
       "The Mysterious Fridge in the Rental",
-      "The proposed sentence was cruel and unusual"
+      "The proposed sentence was cruel and unusual",
+      "I sold my body for a fish"
     ]
   },
   "uploads": [
@@ -6393,6 +6394,21 @@
       "tiktok": false,
       "tiktok_post_ids": [],
       "ts": "2026-12-17T12:21:42"
+    },
+    {
+      "channel": "threadfire",
+      "topic": "I sold my body for a fish",
+      "title": "A Price Too High",
+      "story": "I just sold my body for ten dollars.",
+      "story_id": "reddit:1ymhcwf",
+      "story_url": "https://reddit.com/r/shortscarystories/comments/1ymhcwf/i_just_sold_my_body_for_ten_dollars/",
+      "trend_id": null,
+      "trend_url": null,
+      "theme": null,
+      "youtube": null,
+      "tiktok": false,
+      "tiktok_post_ids": [],
+      "ts": "2026-12-17T18:14:32"
     }
   ]
 }
