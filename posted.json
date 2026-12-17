@@ -333,7 +333,8 @@
       "My uncle wouldn't lend me $3,000. Then he left me ten million. Now I know why.",
       "I'm not gay, but I looked",
       "My coworker's 'free' coffee break cost me my job",
-      "The Mysterious Fridge in the Rental"
+      "The Mysterious Fridge in the Rental",
+      "The proposed sentence was cruel and unusual"
     ]
   },
   "uploads": [
@@ -6377,6 +6378,21 @@
       "tiktok": false,
       "tiktok_post_ids": [],
       "ts": "2026-12-17T04:14:14"
+    },
+    {
+      "channel": "threadfire",
+      "topic": "The proposed sentence was cruel and unusual",
+      "title": "The Unspoken Verdict",
+      "story": "The proposed sentence was cruel and unusual.",
+      "story_id": "reddit:1ylj3be",
+      "story_url": "https://reddit.com/r/shortscarystories/comments/1ylj3be/the_proposed_sentence_was_cruel_and_unusual/",
+      "trend_id": null,
+      "trend_url": null,
+      "theme": null,
+      "youtube": null,
+      "tiktok": false,
+      "tiktok_post_ids": [],
+      "ts": "2026-12-17T12:21:42"
     }
   ]
 }
