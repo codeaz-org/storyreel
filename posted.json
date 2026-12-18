@@ -337,7 +337,8 @@
       "The proposed sentence was cruel and unusual",
       "I sold my body for a fish",
       "My brother brought his kids to my Christmas Party",
-      "My sister and I can't remember our little brother existing for most of our childhood"
+      "My sister and I can't remember our little brother existing for most of our childhood",
+      "The Price of Miracle"
     ]
   },
   "uploads": [
@@ -6441,6 +6442,21 @@
       "tiktok": false,
       "tiktok_post_ids": [],
       "ts": "2026-12-18T03:11:50"
+    },
+    {
+      "channel": "threadfire",
+      "topic": "The Price of Miracle",
+      "title": "The Dark Bargain",
+      "story": "The Things She Forgot",
+      "story_id": "reddit:1ylksej",
+      "story_url": "https://reddit.com/r/shortscarystories/comments/1ylksej/the_things_she_forgot/",
+      "trend_id": null,
+      "trend_url": null,
+      "theme": null,
+      "youtube": null,
+      "tiktok": false,
+      "tiktok_post_ids": [],
+      "ts": "2026-12-18T12:19:38"
     }
   ]
 }
