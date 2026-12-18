@@ -336,7 +336,8 @@
       "The Mysterious Fridge in the Rental",
       "The proposed sentence was cruel and unusual",
       "I sold my body for a fish",
-      "My brother brought his kids to my Christmas Party"
+      "My brother brought his kids to my Christmas Party",
+      "My sister and I can't remember our little brother existing for most of our childhood"
     ]
   },
   "uploads": [
@@ -6425,6 +6426,21 @@
       "tiktok": false,
       "tiktok_post_ids": [],
       "ts": "2026-12-17T22:10:20"
+    },
+    {
+      "channel": "threadfire",
+      "topic": "My sister and I can't remember our little brother existing for most of our childhood",
+      "title": "The Forgotten Brother",
+      "story": "My sister and I can't remember our little brother existing for most of our childhood.",
+      "story_id": "reddit:1ymrz3c",
+      "story_url": "https://reddit.com/r/Glitch_in_the_Matrix/comments/1ymrz3c/my_sister_and_i_cant_remember_our_little_brother/",
+      "trend_id": null,
+      "trend_url": null,
+      "theme": null,
+      "youtube": null,
+      "tiktok": false,
+      "tiktok_post_ids": [],
+      "ts": "2026-12-18T03:11:50"
     }
   ]
 }
