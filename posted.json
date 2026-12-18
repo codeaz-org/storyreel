@@ -339,7 +339,8 @@
       "My brother brought his kids to my Christmas Party",
       "My sister and I can't remember our little brother existing for most of our childhood",
       "The Price of Miracle",
-      "A Man's Pecan Harvest Uncovers a Mysterious Past"
+      "A Man's Pecan Harvest Uncovers a Mysterious Past",
+      "The Note on the Fridge: A Warning I Should Have Heeded"
     ]
   },
   "uploads": [
@@ -6473,6 +6474,21 @@
       "tiktok": false,
       "tiktok_post_ids": [],
       "ts": "2026-12-18T17:11:05"
+    },
+    {
+      "channel": "threadfire",
+      "topic": "The Note on the Fridge: A Warning I Should Have Heeded",
+      "title": "The Note on the Fridge",
+      "story": "If you ever find a note asking you to count the people in a house, don't change the number.",
+      "story_id": "reddit:1ym7zrf",
+      "story_url": "https://reddit.com/r/nosleep/comments/1ym7zrf/if_you_ever_find_a_note_asking_you_to_count_the/",
+      "trend_id": null,
+      "trend_url": null,
+      "theme": null,
+      "youtube": null,
+      "tiktok": false,
+      "tiktok_post_ids": [],
+      "ts": "2026-12-18T21:54:52"
     }
   ]
 }
