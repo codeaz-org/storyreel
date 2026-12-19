@@ -343,7 +343,8 @@
       "The Note on the Fridge: A Warning I Should Have Heeded",
       "Counting the Children at Low Gill",
       "I thought they were my dad's friends, until it clicked",
-      "The Vanishing Attic"
+      "The Vanishing Attic",
+      "I think I almost got murdered last month"
     ]
   },
   "uploads": [
@@ -6537,6 +6538,21 @@
       "tiktok": false,
       "tiktok_post_ids": [],
       "ts": "2026-12-19T16:20:50"
+    },
+    {
+      "channel": "threadfire",
+      "topic": "I think I almost got murdered last month",
+      "title": "A Close Call on a Dark Road",
+      "story": "I think I almost got murdered last month",
+      "story_id": "reddit:1ymisng",
+      "story_url": "https://reddit.com/r/creepyencounters/comments/1ymisng/i_think_i_almost_got_murdered_last_month/",
+      "trend_id": null,
+      "trend_url": null,
+      "theme": null,
+      "youtube": null,
+      "tiktok": false,
+      "tiktok_post_ids": [],
+      "ts": "2026-12-19T20:57:25"
     }
   ]
 }
