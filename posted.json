@@ -342,7 +342,8 @@
       "A Man's Pecan Harvest Uncovers a Mysterious Past",
       "The Note on the Fridge: A Warning I Should Have Heeded",
       "Counting the Children at Low Gill",
-      "I thought they were my dad's friends, until it clicked"
+      "I thought they were my dad's friends, until it clicked",
+      "The Vanishing Attic"
     ]
   },
   "uploads": [
@@ -6521,6 +6522,21 @@
       "tiktok": false,
       "tiktok_post_ids": [],
       "ts": "2026-12-19T11:27:05"
+    },
+    {
+      "channel": "threadfire",
+      "topic": "The Vanishing Attic",
+      "title": "The Shadows in the Attic",
+      "story": "Attic in my grandmothers house disappeared",
+      "story_id": "reddit:1ym46xm",
+      "story_url": "https://reddit.com/r/Glitch_in_the_Matrix/comments/1ym46xm/attic_in_my_grandmothers_house_disappeared/",
+      "trend_id": null,
+      "trend_url": null,
+      "theme": null,
+      "youtube": null,
+      "tiktok": false,
+      "tiktok_post_ids": [],
+      "ts": "2026-12-19T16:20:50"
     }
   ]
 }
